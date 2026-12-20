@@ -1,0 +1,23 @@
+# Local archives, reverse engineering artifacts & screenshots (never commit)
+original/
+recon/
+tools/
+_old/
+PROGRESS.md
+
+# Build & packaging outputs (binaries published via GitHub Releases)
+build/
+dist/
+payload/
+*.dll
+*.exe
+*.spec
+*.cfg
+*.log
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*.tmp
+.vscode/
+.idea/
